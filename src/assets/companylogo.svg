@@ -1,0 +1,73 @@
+<svg width="500" height="500" viewBox="0 0 500 500" xmlns="http://www.w3.org/2000/svg">
+
+  <defs>
+    <linearGradient id="grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2563EB"/>
+      <stop offset="100%" stop-color="#06B6D4"/>
+    </linearGradient>
+
+    <filter id="shadow">
+      <feDropShadow dx="0" dy="8" stdDeviation="8" flood-opacity="0.15"/>
+    </filter>
+  </defs>
+
+  <!-- Background Circle -->
+  <circle
+    cx="250"
+    cy="250"
+    r="180"
+    fill="#0F172A"
+    filter="url(#shadow)"
+  />
+
+  <!-- Mountain -->
+  <path
+    d="M120 320
+       L210 170
+       L250 240
+       L290 180
+       L380 320
+       Z"
+    fill="url(#grad)"
+  />
+
+  <!-- Peak Highlight -->
+  <path
+    d="M210 170
+       L250 240
+       L270 205
+       L240 155
+       Z"
+    fill="#E0F2FE"
+    opacity="0.9"
+  />
+
+  <!-- Upward Arrow -->
+  <path
+    d="M230 285
+       L285 230
+       L275 215
+       L330 215
+       L330 270
+       L315 260
+       L260 315
+       Z"
+    fill="white"
+  />
+
+  <!-- Digital Nodes -->
+  <circle cx="170" cy="340" r="6" fill="#38BDF8"/>
+  <circle cx="330" cy="340" r="6" fill="#38BDF8"/>
+  <circle cx="250" cy="135" r="6" fill="#38BDF8"/>
+
+  <line x1="170" y1="340" x2="250" y2="135"
+        stroke="#38BDF8"
+        stroke-width="2"
+        opacity="0.4"/>
+
+  <line x1="330" y1="340" x2="250" y2="135"
+        stroke="#38BDF8"
+        stroke-width="2"
+        opacity="0.4"/>
+
+</svg>
